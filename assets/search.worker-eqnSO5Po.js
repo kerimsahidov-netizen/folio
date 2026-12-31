@@ -1,0 +1,1 @@
+(function(){"use strict";onmessage=({data:{text:o,needle:e}})=>{const s=o.toLowerCase(),a=new Uint32Array(Math.floor(s.length/e.length));let t=0,n=0;for(;(t=s.indexOf(e,t))>=0;)a[n++]=t,t+=e.length;let r=a.subarray(0,n);postMessage(r,[r.buffer])}})();
